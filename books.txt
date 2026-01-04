@@ -1,0 +1,5 @@
+1,Python Basics,Guido,Available
+2,Data Science,Smith,Issued
+3,Machine Learning,Andrew,Available
+4,Database Systems,Elmasri,Available
+5,Operating Systems,Silberschatz,Issued
